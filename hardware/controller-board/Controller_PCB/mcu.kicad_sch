@@ -16282,4 +16282,239 @@
 			)
 		)
 	)
+	(label "G19_D4"
+		(at 330.2 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b3bb9db-8699-499f-ada0-f2d24078a758")
+	)
+	(label "G17_C4"
+		(at 248.92 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ae0d4394-82f0-47b2-88d5-ab1aee3dfc77")
+	)
+	(label "G20_D#4"
+		(at 330.2 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf9fb0f9-6288-4c28-bb8a-e0873454082d")
+	)
+	(label "G16_B3"
+		(at 248.92 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9e653aee-6f1c-4453-9367-be431276ee65")
+	)
+	(label "G18_C#4"
+		(at 330.2 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e844667-9688-4c3b-b279-3f96a0a99a3a")
+	)
+	(no_connect
+		(at 248.92 104.14)
+		(uuid "7c2ace90-adf4-4385-8e0b-4f998b5e7571")
+	)
+	(no_connect
+		(at 330.2 182.88)
+		(uuid "66727da2-9cc8-4886-93cc-25b8161f9740")
+	)
+	(no_connect
+		(at 330.2 185.42)
+		(uuid "6798fc34-a7a1-410d-9946-6fe4f0df18bd")
+	)
+	(no_connect
+		(at 330.2 187.96)
+		(uuid "f897b176-fd94-4840-9925-8faba4e2fa5c")
+	)
+	(wire
+		(pts
+			(xy 330.2 111.76) (xy 345.44 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcdd089b-f401-47e3-b451-494ef2d81fa9")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 345.44 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e6c55d6f-352b-4e1e-885e-eda106686885")
+		(property "Reference" "R204"
+			(at 347.98 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 347.98 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 345.44 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "BOOT1 (PB2) pull-down, keeps BOOT1 low at reset"
+			(at 345.44 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd563dee-5a12-497a-9048-dbaf4e6de47c")
+		)
+		(pin "2"
+			(uuid "0fb13830-0d23-4529-984e-9e222e6e6d8e")
+		)
+		(instances
+			(project "Controller_PCB"
+				(path "/a062022b-d2b8-4d47-b17a-90e5c86275a3/ca04b7d2-49b5-4a8b-aba5-90a726f1894c"
+					(reference "R204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 345.44 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a278b0d9-44b4-4571-9452-4414ed6536cd")
+		(property "Reference" "#PWR0226"
+			(at 345.44 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 345.44 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 345.44 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 345.44 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "575ef9e6-18ad-45a0-a9d0-327f6d8ece08")
+		)
+		(instances
+			(project "Controller_PCB"
+				(path "/a062022b-d2b8-4d47-b17a-90e5c86275a3/ca04b7d2-49b5-4a8b-aba5-90a726f1894c"
+					(reference "#PWR0226")
+					(unit 1)
+				)
+			)
+		)
+	)
 )
