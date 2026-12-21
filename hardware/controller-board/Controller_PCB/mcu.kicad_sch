@@ -9133,16 +9133,6 @@
 		)
 		(uuid "1aa36c50-6509-4a5a-83ca-378b5a972f44")
 	)
-	(label "STRING_DRIVE_G"
-		(at 248.92 193.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1b5bbed6-c3d5-47e2-97c4-aeff7fdfdc81")
-	)
 	(label "E03_G1"
 		(at 330.2 246.38 0)
 		(effects
@@ -9312,16 +9302,6 @@
 			(justify left bottom)
 		)
 		(uuid "2f8f81fa-8455-4fd5-94cf-d00e02ea716e")
-	)
-	(label "STRING_DRIVE_A"
-		(at 248.92 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "320a325e-1cd9-4289-b146-38bcba394e65")
 	)
 	(label "D06_G#2"
 		(at 129.54 298.45 180)
@@ -9923,16 +9903,6 @@
 		)
 		(uuid "93624305-57ca-4ba7-967c-ec5321a836c8")
 	)
-	(label "STRING_DRIVE_D"
-		(at 248.92 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "942a11b9-73ba-4305-a1d6-e17398d1ccc6")
-	)
 	(label "A06_D#2"
 		(at 187.96 205.74 180)
 		(effects
@@ -10443,16 +10413,6 @@
 		)
 		(uuid "d113987c-d9af-4474-98ff-d4db9a6ec9fb")
 	)
-	(label "STRING_DRIVE_E"
-		(at 248.92 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d2d2bfcd-db22-42f5-9589-6704ee471719")
-	)
 	(label "VDDA_MCU"
 		(at 309.88 50.8 90)
 		(effects
@@ -10683,6 +10643,17 @@
 		)
 		(uuid "ff41277e-1ed2-4ba7-9ef3-6350d8d9b435")
 	)
+	(hierarchical_label "STRING_DRIVE_G"
+		(shape input)
+		(at 248.92 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "021446e3-80cc-4de4-8167-93c0f926a5fc")
+	)
 	(hierarchical_label "SWO"
 		(shape input)
 		(at 331.47 114.3 0)
@@ -10693,6 +10664,28 @@
 			(justify left)
 		)
 		(uuid "06dba400-c36f-4980-8881-f056d2835c4a")
+	)
+	(hierarchical_label "STRING_DRIVE_D"
+		(shape input)
+		(at 248.92 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "09154107-56dc-48a9-9c69-33d00550c1c9")
+	)
+	(hierarchical_label "STRING_DRIVE_A"
+		(shape input)
+		(at 248.92 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2e32e7f2-e265-4dd3-abf4-ad556fbfefce")
 	)
 	(hierarchical_label "{FRET_A}"
 		(shape input)
@@ -10858,6 +10851,17 @@
 			(justify left)
 		)
 		(uuid "da11142d-e3f4-4fd3-b993-7ea94b4c8c15")
+	)
+	(hierarchical_label "STRING_DRIVE_E"
+		(shape input)
+		(at 248.92 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e5fb7c3f-3372-4440-8ee9-b856d547a170")
 	)
 	(hierarchical_label "UART_TX_MIDI"
 		(shape output)

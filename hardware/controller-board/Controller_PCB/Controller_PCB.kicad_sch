@@ -2066,6 +2066,52 @@
 		)
 	)
 	(sheet
+		(at 142.24 140.97)
+		(size 59.69 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cffe7079-2dc4-40a9-b6b0-f5b64323cc20")
+		(property "Sheetname" "Battery Management System"
+			(at 142.24 140.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "battery_management_system.kicad_sch"
+			(at 142.24 158.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Controller_PCB"
+				(path "/a062022b-d2b8-4d47-b17a-90e5c86275a3"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 38.1 69.85)
 		(size 69.85 139.7)
 		(exclude_from_sim no)
