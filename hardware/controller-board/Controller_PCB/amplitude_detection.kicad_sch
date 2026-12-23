@@ -1953,12 +1953,6 @@
 		(uuid "0484f5d9-d03a-4ef6-ac52-d75f33a9848e")
 	)
 	(junction
-		(at 198.12 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08803196-5a9a-4dfc-9faa-97e110f51bf8")
-	)
-	(junction
 		(at 146.05 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2013,12 +2007,6 @@
 		(uuid "7f4762aa-720c-4382-8013-98d362fd5014")
 	)
 	(junction
-		(at 198.12 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "82e448cf-1196-407b-85ab-2160511619cc")
-	)
-	(junction
 		(at 114.3 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2049,22 +2037,10 @@
 		(uuid "b1560a1c-d50c-48c3-8190-5c82abd7dfec")
 	)
 	(junction
-		(at 210.82 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cabb70ff-537a-4f7b-bb61-8ae263ed056f")
-	)
-	(junction
 		(at 114.3 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb9d7cf4-e232-43b4-b700-347b6cfb81a6")
-	)
-	(junction
-		(at 198.12 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc30560d-7daf-4c74-a373-d429db8c3aa5")
 	)
 	(junction
 		(at 60.96 60.96)
@@ -2117,16 +2093,6 @@
 			(type default)
 		)
 		(uuid "039066e8-bc1d-4c14-a977-9419cc01ab50")
-	)
-	(wire
-		(pts
-			(xy 198.12 105.41) (xy 198.12 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07bb17b1-b866-4602-8871-69a361bfd90f")
 	)
 	(wire
 		(pts
@@ -2247,16 +2213,6 @@
 			(type default)
 		)
 		(uuid "28f75ce3-b003-4fa1-afe9-4de9cb1dc643")
-	)
-	(wire
-		(pts
-			(xy 198.12 107.95) (xy 198.12 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d46ddcf-d939-4383-b040-65a47a78894c")
 	)
 	(wire
 		(pts
@@ -2400,16 +2356,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 110.49) (xy 198.12 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54795862-7fa5-4d32-a2bb-42c6b63e2b17")
-	)
-	(wire
-		(pts
 			(xy 233.68 105.41) (xy 233.68 102.87)
 		)
 		(stroke
@@ -2510,16 +2456,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 113.03) (xy 198.12 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7be453b2-4052-4223-a126-b15a6caa186c")
-	)
-	(wire
-		(pts
 			(xy 129.54 107.95) (xy 146.05 107.95)
 		)
 		(stroke
@@ -2567,16 +2503,6 @@
 			(type default)
 		)
 		(uuid "965f8aed-34bc-4b81-bec1-ff4b8a3c0205")
-	)
-	(wire
-		(pts
-			(xy 198.12 118.11) (xy 210.82 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98332890-2bd9-48de-b5ef-6eb692aa6ec3")
 	)
 	(wire
 		(pts
@@ -3072,12 +2998,12 @@
 	)
 	(hierarchical_label "Whammy Bar Pickup"
 		(shape input)
-		(at 205.74 129.54 0)
+		(at 217.17 128.27 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "05f3aea9-79c9-49ff-a1ba-03fcd8b58802")
 	)
@@ -3179,28 +3105,6 @@
 			(justify right)
 		)
 		(uuid "77651248-7027-477a-ba14-eee314511e56")
-	)
-	(hierarchical_label "MIDI_CH"
-		(shape input)
-		(at 207.01 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8f68f713-e0d8-4edf-9459-be916b6e6b9c")
-	)
-	(hierarchical_label "MIDI_Mode"
-		(shape input)
-		(at 208.28 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "958a71ce-6de7-4d25-9432-f3a7945bad82")
 	)
 	(hierarchical_label "Piezo_D-"
 		(shape input)
