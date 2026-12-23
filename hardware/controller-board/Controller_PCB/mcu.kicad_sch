@@ -6935,6 +6935,16 @@
 	)
 	(wire
 		(pts
+			(xy 330.2 193.04) (xy 331.47 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24a385c4-b9fb-4c4e-af4f-a17f42880ea2")
+	)
+	(wire
+		(pts
 			(xy 146.05 39.37) (xy 152.4 39.37)
 		)
 		(stroke
@@ -7675,6 +7685,16 @@
 	)
 	(wire
 		(pts
+			(xy 347.98 118.11) (xy 347.98 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "779258a5-d583-487d-9c50-1b0d645ef992")
+	)
+	(wire
+		(pts
 			(xy 289.56 53.34) (xy 289.56 50.8)
 		)
 		(stroke
@@ -7762,6 +7782,16 @@
 			(type default)
 		)
 		(uuid "87433650-00bd-4578-9f51-fd672e57e7ab")
+	)
+	(wire
+		(pts
+			(xy 330.2 203.2) (xy 331.47 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87438222-6b8f-4c37-bd66-0fc0e4a4c3b4")
 	)
 	(wire
 		(pts
@@ -8085,6 +8115,16 @@
 	)
 	(wire
 		(pts
+			(xy 330.2 198.12) (xy 331.47 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2c5d2b2-3cae-4121-bcad-e37ff207ea30")
+	)
+	(wire
+		(pts
 			(xy 330.2 142.24) (xy 336.55 142.24)
 		)
 		(stroke
@@ -8295,7 +8335,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 111.76) (xy 345.44 111.76)
+			(xy 330.2 111.76) (xy 347.98 111.76)
 		)
 		(stroke
 			(width 0)
@@ -8392,16 +8432,6 @@
 			(type default)
 		)
 		(uuid "c044e133-4091-4401-be0b-71b0b6bf5fb0")
-	)
-	(wire
-		(pts
-			(xy 331.47 114.3) (xy 330.2 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c12adab3-bca3-4c55-8419-aca8e2f60b7f")
 	)
 	(wire
 		(pts
@@ -8512,6 +8542,16 @@
 			(type default)
 		)
 		(uuid "d3b45c6f-6297-4a85-8f8e-9d0a4a6c3047")
+	)
+	(wire
+		(pts
+			(xy 330.2 200.66) (xy 331.47 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4bb46e3-b14f-4be5-ab2e-2d94c845475e")
 	)
 	(wire
 		(pts
@@ -8812,6 +8852,16 @@
 			(type default)
 		)
 		(uuid "f52ac32e-985a-4145-8451-3a1509c00561")
+	)
+	(wire
+		(pts
+			(xy 330.2 195.58) (xy 331.47 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f589f1ab-83cd-4ade-8829-9c3520db46b6")
 	)
 	(wire
 		(pts
@@ -10645,7 +10695,7 @@
 	)
 	(hierarchical_label "STRING_DRIVE_G"
 		(shape input)
-		(at 248.92 190.5 180)
+		(at 248.92 193.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10656,7 +10706,7 @@
 	)
 	(hierarchical_label "SWO"
 		(shape input)
-		(at 331.47 114.3 0)
+		(at 330.2 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10667,7 +10717,7 @@
 	)
 	(hierarchical_label "STRING_DRIVE_D"
 		(shape input)
-		(at 248.92 193.04 180)
+		(at 248.92 190.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10675,6 +10725,28 @@
 			(justify right)
 		)
 		(uuid "09154107-56dc-48a9-9c69-33d00550c1c9")
+	)
+	(hierarchical_label "PianoMono"
+		(shape input)
+		(at 331.47 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20522a01-fd18-4d72-8be8-9eb28fa2d878")
+	)
+	(hierarchical_label "PianoPoly"
+		(shape input)
+		(at 331.47 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "211ba42a-3470-4094-a5e5-8b557176e5d6")
 	)
 	(hierarchical_label "STRING_DRIVE_A"
 		(shape input)
@@ -10697,6 +10769,17 @@
 			(justify left)
 		)
 		(uuid "314871ed-3ee1-4104-a4b0-81ead87f47ee")
+	)
+	(hierarchical_label "Channel_Bit3"
+		(shape input)
+		(at 330.2 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "38f02cc5-48a3-415c-a51f-4ff6d6623c80")
 	)
 	(hierarchical_label "ADC_MISO"
 		(shape input)
@@ -10753,6 +10836,28 @@
 		)
 		(uuid "839dc77b-d142-49af-b326-d352161f6dbf")
 	)
+	(hierarchical_label "Channel_Bit4"
+		(shape input)
+		(at 330.2 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "97ccd802-dea0-49b3-94f9-fcd79811cab1")
+	)
+	(hierarchical_label "Channel_Bit2"
+		(shape input)
+		(at 330.2 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a03a988b-6abd-43dc-9262-b12bfc845158")
+	)
 	(hierarchical_label "{FRET_E}"
 		(shape input)
 		(at 111.76 185.42 0)
@@ -10763,6 +10868,17 @@
 			(justify left)
 		)
 		(uuid "a68271fb-f220-4885-8fda-d0b28a6e420a")
+	)
+	(hierarchical_label "Channel_Bit1"
+		(shape input)
+		(at 330.2 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a7e634af-7d57-4410-9dde-8b0ec0207e92")
 	)
 	(hierarchical_label "ADC_CS"
 		(shape output)
@@ -10830,6 +10946,17 @@
 		)
 		(uuid "c568f4dd-9620-424d-aec3-6e990441d85b")
 	)
+	(hierarchical_label "PluckMono"
+		(shape input)
+		(at 331.47 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6ac7eaa-6e88-4ca2-be0b-1b503dbaf714")
+	)
 	(hierarchical_label "ADC_SCK"
 		(shape output)
 		(at 336.55 139.7 0)
@@ -10851,6 +10978,28 @@
 			(justify left)
 		)
 		(uuid "da11142d-e3f4-4fd3-b993-7ea94b4c8c15")
+	)
+	(hierarchical_label "PluckPoly"
+		(shape input)
+		(at 331.47 200.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dab72076-2a69-48d4-b941-4a5fc415eced")
+	)
+	(hierarchical_label "Latch"
+		(shape input)
+		(at 331.47 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dea870bc-06bb-45e0-8699-022aa5072619")
 	)
 	(hierarchical_label "STRING_DRIVE_E"
 		(shape input)
@@ -14952,7 +15101,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 345.44 116.84 0)
+		(at 347.98 118.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14963,7 +15112,7 @@
 		(fields_autoplaced yes)
 		(uuid "a278b0d9-44b4-4571-9452-4414ed6536cd")
 		(property "Reference" "#PWR0226"
-			(at 345.44 123.19 0)
+			(at 347.98 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14974,7 +15123,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 345.44 121.92 0)
+			(at 347.98 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14984,7 +15133,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 345.44 116.84 0)
+			(at 347.98 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14995,7 +15144,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 345.44 116.84 0)
+			(at 347.98 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15006,7 +15155,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 345.44 116.84 0)
+			(at 347.98 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15817,7 +15966,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 345.44 114.3 0)
+		(at 347.98 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15827,7 +15976,7 @@
 		(dnp no)
 		(uuid "e6c55d6f-352b-4e1e-885e-eda106686885")
 		(property "Reference" "R204"
-			(at 347.98 113.03 0)
+			(at 350.52 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15838,7 +15987,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 347.98 115.57 0)
+			(at 350.52 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15849,7 +15998,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 345.44 114.3 0)
+			(at 347.98 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15860,7 +16009,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 345.44 114.3 0)
+			(at 347.98 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15871,7 +16020,7 @@
 			)
 		)
 		(property "Description" "BOOT1 (PB2) pull-down, keeps BOOT1 low at reset"
-			(at 345.44 114.3 0)
+			(at 347.98 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

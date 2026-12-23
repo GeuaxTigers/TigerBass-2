@@ -57,7 +57,7 @@
 	)
 	(text "Battery input and regulation"
 		(exclude_from_sim no)
-		(at 139.7 166.37 0)
+		(at 138.43 200.66 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -79,7 +79,7 @@
 	)
 	(text "Piezo harness"
 		(exclude_from_sim no)
-		(at 76.2 116.84 0)
+		(at 80.01 111.252 0)
 		(effects
 			(font
 				(size 1.2 1.2)
@@ -112,7 +112,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 120.65) (xy 120.65 120.65)
+			(xy 107.95 110.49) (xy 121.92 110.49)
 		)
 		(stroke
 			(width 0)
@@ -132,7 +132,17 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 109.22) (xy 144.78 109.22)
+			(xy 107.95 151.13) (xy 237.49 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "065ae4c4-dd61-4831-9981-11a7be23cae2")
+	)
+	(wire
+		(pts
+			(xy 107.95 104.14) (xy 144.78 104.14)
 		)
 		(stroke
 			(width 0)
@@ -159,6 +169,16 @@
 			(type default)
 		)
 		(uuid "0ca36b2c-987b-463d-9318-e17cef162a86")
+	)
+	(wire
+		(pts
+			(xy 107.95 161.29) (xy 237.49 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e43d7c0-36eb-4880-b747-70c879b6944e")
 	)
 	(wire
 		(pts
@@ -202,7 +222,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 147.32) (xy 120.65 147.32)
+			(xy 107.95 137.16) (xy 121.92 137.16)
 		)
 		(stroke
 			(width 0)
@@ -222,7 +242,17 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 134.62) (xy 219.71 134.62)
+			(xy 107.95 143.51) (xy 237.49 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e45d084-f2b4-4735-80df-e97b6ffcfbd3")
+	)
+	(wire
+		(pts
+			(xy 219.71 128.27) (xy 237.49 128.27)
 		)
 		(stroke
 			(width 0)
@@ -232,7 +262,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 97.79) (xy 144.78 97.79)
+			(xy 107.95 92.71) (xy 144.78 92.71)
 		)
 		(stroke
 			(width 0)
@@ -252,7 +282,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 124.46) (xy 120.65 124.46)
+			(xy 107.95 114.3) (xy 121.92 114.3)
 		)
 		(stroke
 			(width 0)
@@ -262,13 +292,23 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 123.19) (xy 219.71 123.19)
+			(xy 219.71 116.84) (xy 237.49 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4041a5c4-b885-407c-b774-d562e6867f55")
+	)
+	(wire
+		(pts
+			(xy 107.95 163.83) (xy 237.49 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "416fc078-0861-47e5-b0f7-b9481a24824c")
 	)
 	(wire
 		(pts
@@ -282,7 +322,7 @@
 	)
 	(bus
 		(pts
-			(xy 107.95 77.47) (xy 144.78 77.47)
+			(xy 107.95 74.93) (xy 144.78 74.93)
 		)
 		(stroke
 			(width 0)
@@ -302,7 +342,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 132.08) (xy 120.65 132.08)
+			(xy 107.95 121.92) (xy 121.92 121.92)
 		)
 		(stroke
 			(width 0)
@@ -322,7 +362,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 139.7) (xy 120.65 139.7)
+			(xy 107.95 129.54) (xy 121.92 129.54)
 		)
 		(stroke
 			(width 0)
@@ -372,7 +412,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 135.89) (xy 120.65 135.89)
+			(xy 107.95 125.73) (xy 121.92 125.73)
 		)
 		(stroke
 			(width 0)
@@ -389,6 +429,16 @@
 			(type default)
 		)
 		(uuid "6f68699e-430d-4085-9385-f62e28612417")
+	)
+	(wire
+		(pts
+			(xy 107.95 158.75) (xy 237.49 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc93c12-c2df-4e14-954c-8966ddededd9")
 	)
 	(wire
 		(pts
@@ -412,6 +462,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 146.05) (xy 237.49 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80b0da22-c957-45e3-8fe6-c2bcc4aed261")
+	)
+	(wire
+		(pts
 			(xy 300.99 139.7) (xy 313.69 139.7)
 		)
 		(stroke
@@ -422,7 +482,7 @@
 	)
 	(bus
 		(pts
-			(xy 107.95 81.28) (xy 144.78 81.28)
+			(xy 107.95 78.74) (xy 144.78 78.74)
 		)
 		(stroke
 			(width 0)
@@ -432,7 +492,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 128.27) (xy 120.65 128.27)
+			(xy 107.95 118.11) (xy 121.92 118.11)
 		)
 		(stroke
 			(width 0)
@@ -492,6 +552,36 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 156.21) (xy 237.49 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d8c5cdf-5442-49d6-8516-69c9e4d04c3b")
+	)
+	(wire
+		(pts
+			(xy 107.95 148.59) (xy 237.49 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3188c32-317e-4710-8bf6-9ef286fc475d")
+	)
+	(wire
+		(pts
+			(xy 107.95 166.37) (xy 237.49 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aaf89075-69ab-4faf-9a8c-58cde4380964")
+	)
+	(wire
+		(pts
 			(xy 234.95 199.39) (xy 219.71 199.39)
 		)
 		(stroke
@@ -542,7 +632,7 @@
 	)
 	(bus
 		(pts
-			(xy 107.95 88.9) (xy 144.78 88.9)
+			(xy 107.95 86.36) (xy 144.78 86.36)
 		)
 		(stroke
 			(width 0)
@@ -562,7 +652,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 105.41) (xy 144.78 105.41)
+			(xy 107.95 100.33) (xy 144.78 100.33)
 		)
 		(stroke
 			(width 0)
@@ -572,7 +662,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 130.81) (xy 219.71 130.81)
+			(xy 219.71 124.46) (xy 237.49 124.46)
 		)
 		(stroke
 			(width 0)
@@ -622,7 +712,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 143.51) (xy 120.65 143.51)
+			(xy 107.95 133.35) (xy 121.92 133.35)
 		)
 		(stroke
 			(width 0)
@@ -632,7 +722,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 101.6) (xy 144.78 101.6)
+			(xy 107.95 96.52) (xy 144.78 96.52)
 		)
 		(stroke
 			(width 0)
@@ -652,7 +742,7 @@
 	)
 	(bus
 		(pts
-			(xy 107.95 85.09) (xy 144.78 85.09)
+			(xy 107.95 82.55) (xy 144.78 82.55)
 		)
 		(stroke
 			(width 0)
@@ -672,7 +762,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 127) (xy 219.71 127)
+			(xy 219.71 120.65) (xy 237.49 120.65)
 		)
 		(stroke
 			(width 0)
@@ -731,7 +821,7 @@
 		(uuid "febc1bee-ced5-4060-a3a5-4d1b194d1cbb")
 	)
 	(label "SWCLK"
-		(at 219.71 127 0)
+		(at 219.71 120.65 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -751,7 +841,7 @@
 		(uuid "04b61f19-28bc-4b7c-83db-0959fc22eb4d")
 	)
 	(label "{NECK_G}"
-		(at 113.03 88.9 0)
+		(at 116.84 86.36 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -761,7 +851,7 @@
 		(uuid "0a169826-970f-49aa-a7d8-c93d4722397a")
 	)
 	(label "{NECK_E}"
-		(at 113.03 77.47 0)
+		(at 116.84 74.93 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -821,7 +911,7 @@
 		(uuid "2ae28f91-25fd-48d3-b942-ac167754a194")
 	)
 	(label "{NECK_A}"
-		(at 113.03 81.28 0)
+		(at 116.84 78.74 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -851,7 +941,7 @@
 		(uuid "54773266-cd47-431d-8ed3-a410f55f2a26")
 	)
 	(label "{NECK_D}"
-		(at 113.03 85.09 0)
+		(at 116.84 82.55 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -861,7 +951,7 @@
 		(uuid "55c11158-7015-4314-a54a-a6782becfa60")
 	)
 	(label "Piezo_G-"
-		(at 120.65 147.32 180)
+		(at 121.92 137.16 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -871,7 +961,7 @@
 		(uuid "57e9c56f-1d66-43dd-aa4b-3f92b792893e")
 	)
 	(label "NRST"
-		(at 219.71 123.19 0)
+		(at 219.71 116.84 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -901,7 +991,7 @@
 		(uuid "5c1a25ef-52b0-43bd-aa32-b2a0978e1ca5")
 	)
 	(label "Piezo_A+"
-		(at 120.65 128.27 180)
+		(at 121.92 118.11 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -951,7 +1041,7 @@
 		(uuid "6ea2081b-e19c-48b5-a1ec-2aa4d56c1905")
 	)
 	(label "Piezo_D+"
-		(at 120.65 135.89 180)
+		(at 121.92 125.73 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1001,7 +1091,7 @@
 		(uuid "79d27453-092d-4c34-bf3e-46490135234a")
 	)
 	(label "STRING_E"
-		(at 113.03 97.79 0)
+		(at 119.38 92.71 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1041,7 +1131,7 @@
 		(uuid "8ac3a526-af0d-4a81-9cb9-d400eec861dd")
 	)
 	(label "Piezo_E-"
-		(at 120.65 124.46 180)
+		(at 121.92 114.3 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1071,7 +1161,7 @@
 		(uuid "94d88b23-212b-4282-9183-1dbdedbbcb39")
 	)
 	(label "Piezo_A-"
-		(at 120.65 132.08 180)
+		(at 121.92 121.92 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1121,7 +1211,7 @@
 		(uuid "b0e83358-1b5e-43b0-9ca2-36cb4a3d2f58")
 	)
 	(label "SWO"
-		(at 219.71 134.62 0)
+		(at 219.71 128.27 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1131,7 +1221,7 @@
 		(uuid "b6ef06f5-6f62-4f11-9f03-14634840f057")
 	)
 	(label "Piezo_E+"
-		(at 120.65 120.65 180)
+		(at 121.92 110.49 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1141,7 +1231,7 @@
 		(uuid "b9cce214-6aa4-4ef2-b7f8-366fb8b7b7fc")
 	)
 	(label "Piezo_G+"
-		(at 120.65 143.51 180)
+		(at 121.92 133.35 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1171,7 +1261,7 @@
 		(uuid "c5d5a450-08dc-4ac7-94b4-b9a18c659542")
 	)
 	(label "STRING_G"
-		(at 113.03 109.22 0)
+		(at 119.38 104.14 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1181,7 +1271,7 @@
 		(uuid "d5afd449-9030-45a2-a345-e2fa89d3639e")
 	)
 	(label "SWDIO"
-		(at 219.71 130.81 0)
+		(at 219.71 124.46 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1211,7 +1301,7 @@
 		(uuid "dca4130e-d9c7-4ee4-afcb-6499b89f354c")
 	)
 	(label "Piezo_D-"
-		(at 120.65 139.7 180)
+		(at 121.92 129.54 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1221,7 +1311,7 @@
 		(uuid "e013e1a0-9817-4b04-a226-8bb429ef57e7")
 	)
 	(label "STRING_A"
-		(at 113.03 101.6 0)
+		(at 119.38 96.52 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1231,7 +1321,7 @@
 		(uuid "e29aa15a-cc09-4949-a373-19f135f63077")
 	)
 	(label "STRING_D"
-		(at 113.03 105.41 0)
+		(at 119.38 100.33 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1477,7 +1567,7 @@
 			)
 		)
 		(pin "{NECK_E}" input
-			(at 144.78 77.47 180)
+			(at 144.78 74.93 180)
 			(uuid "198ee7e7-a3fd-4d98-9ff5-9177211e9fea")
 			(effects
 				(font
@@ -1497,7 +1587,7 @@
 			)
 		)
 		(pin "{NECK_A}" input
-			(at 144.78 81.28 180)
+			(at 144.78 78.74 180)
 			(uuid "da197cc6-35d6-44ac-98cf-d69b84b944c5")
 			(effects
 				(font
@@ -1517,7 +1607,7 @@
 			)
 		)
 		(pin "{NECK_D}" input
-			(at 144.78 85.09 180)
+			(at 144.78 82.55 180)
 			(uuid "250f19b9-4579-458b-a95a-ee774286dfc4")
 			(effects
 				(font
@@ -1537,7 +1627,7 @@
 			)
 		)
 		(pin "{NECK_G}" input
-			(at 144.78 88.9 180)
+			(at 144.78 86.36 180)
 			(uuid "408fd331-f8ce-4d7c-955b-a1c44f7ab1b3")
 			(effects
 				(font
@@ -1557,7 +1647,7 @@
 			)
 		)
 		(pin "STRING_E" output
-			(at 144.78 97.79 180)
+			(at 144.78 92.71 180)
 			(uuid "4f5bb79c-f61f-4cfb-9d90-f754d5fe1655")
 			(effects
 				(font
@@ -1577,7 +1667,7 @@
 			)
 		)
 		(pin "STRING_A" output
-			(at 144.78 101.6 180)
+			(at 144.78 96.52 180)
 			(uuid "0bf1bb0a-c9da-48d6-9c24-90c5dbe234e0")
 			(effects
 				(font
@@ -1597,7 +1687,7 @@
 			)
 		)
 		(pin "STRING_D" output
-			(at 144.78 105.41 180)
+			(at 144.78 100.33 180)
 			(uuid "7eafdc31-1b38-4426-91e4-91a0e6d2508d")
 			(effects
 				(font
@@ -1617,7 +1707,7 @@
 			)
 		)
 		(pin "STRING_G" output
-			(at 144.78 109.22 180)
+			(at 144.78 104.14 180)
 			(uuid "ee6cc545-6b60-479c-83dc-a75e3cae2558")
 			(effects
 				(font
@@ -1645,7 +1735,7 @@
 		)
 	)
 	(sheet
-		(at 139.7 175.26)
+		(at 138.43 209.55)
 		(size 62.23 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1661,7 +1751,7 @@
 		)
 		(uuid "7a994c01-b757-4cde-83a6-e6e347c20d5e")
 		(property "Sheetname" "Power"
-			(at 139.7 174.5484 0)
+			(at 138.43 208.8384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1672,7 +1762,7 @@
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 139.7 198.7046 0)
+			(at 138.43 232.9946 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1820,7 +1910,7 @@
 	)
 	(sheet
 		(at 237.49 69.85)
-		(size 63.5 92.71)
+		(size 63.5 97.79)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1846,7 +1936,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 237.49 163.1446 0)
+			(at 237.49 168.2246 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1978,7 +2068,7 @@
 			)
 		)
 		(pin "NRST" input
-			(at 237.49 123.19 180)
+			(at 237.49 116.84 180)
 			(uuid "a42d2dc3-a639-48c7-8f25-2a0772a48ffb")
 			(effects
 				(font
@@ -1988,7 +2078,7 @@
 			)
 		)
 		(pin "SWCLK" input
-			(at 237.49 127 180)
+			(at 237.49 120.65 180)
 			(uuid "72d6ae5a-1d82-446a-8fff-755b302abb44")
 			(effects
 				(font
@@ -1998,7 +2088,7 @@
 			)
 		)
 		(pin "SWDIO" input
-			(at 237.49 130.81 180)
+			(at 237.49 124.46 180)
 			(uuid "1a7554b5-3b48-46da-a397-958b716aedac")
 			(effects
 				(font
@@ -2008,7 +2098,7 @@
 			)
 		)
 		(pin "SWO" input
-			(at 237.49 134.62 180)
+			(at 237.49 128.27 180)
 			(uuid "c9eeed1c-a328-4d5c-8cf7-a30eebf788ea")
 			(effects
 				(font
@@ -2057,6 +2147,96 @@
 				(justify right)
 			)
 		)
+		(pin "Channel_Bit1" input
+			(at 237.49 143.51 180)
+			(uuid "e8e5ccaf-ff3b-42c2-98e1-0ad2798e8495")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Channel_Bit2" input
+			(at 237.49 146.05 180)
+			(uuid "d463ac1b-1592-4a1e-b76b-187289d25894")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Channel_Bit3" input
+			(at 237.49 148.59 180)
+			(uuid "be721329-4440-4d91-95a9-14a494c5cde6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Channel_Bit4" input
+			(at 237.49 151.13 180)
+			(uuid "79a221fc-a342-46b7-af3f-571198c2116c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Latch" input
+			(at 237.49 156.21 180)
+			(uuid "f5dbb870-9d25-49b3-a9fa-9f654600ace6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PianoMono" input
+			(at 237.49 158.75 180)
+			(uuid "bf3f6328-fa25-4d4a-bc50-53006ce31a1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PianoPoly" input
+			(at 237.49 161.29 180)
+			(uuid "80bb1fbc-80c4-4f70-a3f0-fb841f2ada24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PluckMono" input
+			(at 237.49 163.83 180)
+			(uuid "59efb416-d5f8-4f81-a919-7f03f8278fba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PluckPoly" input
+			(at 237.49 166.37 180)
+			(uuid "954c5523-e878-4ab9-9ea4-8f1288414631")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "Controller_PCB"
 				(path "/a062022b-d2b8-4d47-b17a-90e5c86275a3"
@@ -2066,7 +2246,7 @@
 		)
 	)
 	(sheet
-		(at 142.24 140.97)
+		(at 140.97 175.26)
 		(size 59.69 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2082,7 +2262,7 @@
 		)
 		(uuid "cffe7079-2dc4-40a9-b6b0-f5b64323cc20")
 		(property "Sheetname" "Battery Management System"
-			(at 142.24 140.2584 0)
+			(at 140.97 174.5484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2093,7 +2273,7 @@
 			)
 		)
 		(property "Sheetfile" "battery_management_system.kicad_sch"
-			(at 142.24 158.0646 0)
+			(at 140.97 192.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2151,7 +2331,7 @@
 			)
 		)
 		(pin "{NECK_E}" output
-			(at 107.95 77.47 0)
+			(at 107.95 74.93 0)
 			(uuid "b78c645e-44ee-4e1b-9ae0-700c70f36675")
 			(effects
 				(font
@@ -2161,7 +2341,7 @@
 			)
 		)
 		(pin "{NECK_A}" output
-			(at 107.95 81.28 0)
+			(at 107.95 78.74 0)
 			(uuid "5e0e6b21-d88e-4085-8835-11852b2329b1")
 			(effects
 				(font
@@ -2171,7 +2351,7 @@
 			)
 		)
 		(pin "{NECK_D}" output
-			(at 107.95 85.09 0)
+			(at 107.95 82.55 0)
 			(uuid "8100f079-0245-4e83-bc14-ac8bac02b2b1")
 			(effects
 				(font
@@ -2181,7 +2361,7 @@
 			)
 		)
 		(pin "{NECK_G}" output
-			(at 107.95 88.9 0)
+			(at 107.95 86.36 0)
 			(uuid "f299a2c0-6822-4431-aee2-0fa50cd2d1f6")
 			(effects
 				(font
@@ -2191,7 +2371,7 @@
 			)
 		)
 		(pin "STRING_E" input
-			(at 107.95 97.79 0)
+			(at 107.95 92.71 0)
 			(uuid "da0069e6-1c6e-46a6-a19c-cc97362f68a8")
 			(effects
 				(font
@@ -2201,7 +2381,7 @@
 			)
 		)
 		(pin "STRING_A" input
-			(at 107.95 101.6 0)
+			(at 107.95 96.52 0)
 			(uuid "6ddf7a60-1696-4ffd-9361-69fe62a99d4e")
 			(effects
 				(font
@@ -2211,7 +2391,7 @@
 			)
 		)
 		(pin "STRING_D" input
-			(at 107.95 105.41 0)
+			(at 107.95 100.33 0)
 			(uuid "85079ae6-e37a-4bff-ab8f-1807fd118a14")
 			(effects
 				(font
@@ -2221,7 +2401,7 @@
 			)
 		)
 		(pin "STRING_G" input
-			(at 107.95 109.22 0)
+			(at 107.95 104.14 0)
 			(uuid "c87c3f8c-096c-4f1a-977b-09023035b64a")
 			(effects
 				(font
@@ -2231,7 +2411,7 @@
 			)
 		)
 		(pin "Piezo_E+" input
-			(at 107.95 120.65 0)
+			(at 107.95 110.49 0)
 			(uuid "27850ddb-128e-434d-ad7c-0823faeb89f3")
 			(effects
 				(font
@@ -2241,7 +2421,7 @@
 			)
 		)
 		(pin "Piezo_E-" input
-			(at 107.95 124.46 0)
+			(at 107.95 114.3 0)
 			(uuid "1b5516e2-2934-4f4f-9f4a-a752c5fd713a")
 			(effects
 				(font
@@ -2251,7 +2431,7 @@
 			)
 		)
 		(pin "Piezo_A+" input
-			(at 107.95 128.27 0)
+			(at 107.95 118.11 0)
 			(uuid "22e9b8eb-3577-4a29-9225-71abc413bcce")
 			(effects
 				(font
@@ -2261,7 +2441,7 @@
 			)
 		)
 		(pin "Piezo_A-" input
-			(at 107.95 132.08 0)
+			(at 107.95 121.92 0)
 			(uuid "129eb3db-0714-4284-aa45-8afd52b3ec27")
 			(effects
 				(font
@@ -2271,7 +2451,7 @@
 			)
 		)
 		(pin "Piezo_D+" input
-			(at 107.95 135.89 0)
+			(at 107.95 125.73 0)
 			(uuid "22291bb1-f8ba-49dd-a7b1-26fdb1c53179")
 			(effects
 				(font
@@ -2281,7 +2461,7 @@
 			)
 		)
 		(pin "Piezo_D-" input
-			(at 107.95 139.7 0)
+			(at 107.95 129.54 0)
 			(uuid "088f4c03-e643-4559-91eb-45f02dee6f17")
 			(effects
 				(font
@@ -2291,7 +2471,7 @@
 			)
 		)
 		(pin "Piezo_G+" input
-			(at 107.95 143.51 0)
+			(at 107.95 133.35 0)
 			(uuid "b2beb319-6468-4a46-838f-a3cebb2585e6")
 			(effects
 				(font
@@ -2301,7 +2481,7 @@
 			)
 		)
 		(pin "Piezo_G-" input
-			(at 107.95 147.32 0)
+			(at 107.95 137.16 0)
 			(uuid "8bb03c4a-7183-433f-bab5-e0656e34058d")
 			(effects
 				(font
@@ -2430,9 +2610,89 @@
 				(justify right)
 			)
 		)
-		(pin "MIDI_CH" input
-			(at 107.95 194.31 0)
-			(uuid "bccf5def-0c00-4178-8946-e83afda579fb")
+		(pin "Channel_Bit1" input
+			(at 107.95 143.51 0)
+			(uuid "9c776328-22a6-4ae9-a1a4-0a73b7b584d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Channel_Bit2" input
+			(at 107.95 146.05 0)
+			(uuid "4d4b5e13-ad8b-4349-8dfc-42626d0bb0c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Channel_Bit3" input
+			(at 107.95 148.59 0)
+			(uuid "367addcc-c9d8-40e1-8ecf-15941d4da9a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Channel_Bit4" input
+			(at 107.95 151.13 0)
+			(uuid "8ce6de44-d495-40d4-8fe9-c8fdd671393d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Latch" input
+			(at 107.95 156.21 0)
+			(uuid "394a97c3-5643-40cb-a826-f83c3be11494")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PianoMono" input
+			(at 107.95 158.75 0)
+			(uuid "17c1d445-37bc-4812-a288-3c8bdd5d6ade")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PianoPoly" input
+			(at 107.95 161.29 0)
+			(uuid "528d64b9-b9fe-44d0-8d2e-b87331fc32e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PluckMono" input
+			(at 107.95 163.83 0)
+			(uuid "2645c3f9-50f6-4254-899f-c0166a97fbe8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PluckPoly" input
+			(at 107.95 166.37 0)
+			(uuid "96251f18-3295-4413-a7f1-e74fc6a63170")
 			(effects
 				(font
 					(size 1.27 1.27)
